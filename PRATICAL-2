@@ -1,0 +1,43 @@
+<html>
+<head>
+    <title>Anime Slide</title>
+</head>
+
+<body>
+
+<table border="1" width="700" height="400" align="center">
+<tr>
+
+<td width="500" valign="top">
+
+<b>TWINKLE CHAUDHARY<br>CS5125</b>
+
+<br><br>
+
+<b>WANT TO WATCH ANIME ?????</b>
+
+<br><br>
+
+These are the best sites!<br><br>
+
+HI ANIME<br>
+ANIWAVE<br>
+ANIMEFLIX<br><br>
+
+Hope you enjoy<br><br>
+
+This is my first time using html.<br>
+I think I am understanding it little.
+
+</td>
+
+<td width="200">
+
+
+</td>
+
+</tr>
+</table>
+
+</body>
+</html>
